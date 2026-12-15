@@ -1,0 +1,18 @@
+{
+  "student_id": "2026201151",
+  "domain": "onlayn_kurs",
+  "branches": [
+    "Nəsimi",
+    "Səbail",
+    "Xətai"
+  ],
+  "row_counts": {
+    "people": 800,
+    "items": 300,
+    "events": 25000,
+    "changes": 51
+  },
+  "database": "PostgreSQL",
+  "schema": "Star Schema",
+  "scd_type": 2
+}
