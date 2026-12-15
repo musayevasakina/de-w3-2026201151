@@ -1,0 +1,10 @@
+-- Run only in your own local test database. Demonstrates why string concatenation is unsafe.
+-- Vulnerable pattern (do not use in production):
+-- user_input = "' OR '1'='1"
+-- unsafe_sql = "SELECT branch_name FROM de_w3.dim_branch WHERE branch_name = '" + user_input + "';"
+-- The resulting predicate becomes true for every row.
+--
+-- Safe parameterized version in Python:
+-- conn.execute(text("SELECT branch_name FROM de_w3.dim_branch WHERE branch_name = :branch"),
+--              {"branch": user_input})
+-- With parameter binding, the input is treated as a literal value, not executable SQL.
